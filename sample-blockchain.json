@@ -1,0 +1,38 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2024-01-01T00:00:00.000Z",
+    "senderId": "genesis",
+    "message": "Genesis block - Welcome to WhisperNet",
+    "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "signature": "a1b2c3d4e5f6789012345678901234567890abcdef1234567890abcdef123456",
+    "hash": "f1e2d3c4b5a6789012345678901234567890abcdef1234567890abcdef123456"
+  },
+  {
+    "index": 1,
+    "timestamp": "2024-01-01T12:00:00.000Z",
+    "senderId": "alice@whispernet.com",
+    "message": "Hello everyone! This is my first message on WhisperNet.",
+    "previousHash": "f1e2d3c4b5a6789012345678901234567890abcdef1234567890abcdef123456",
+    "signature": "b2c3d4e5f6789012345678901234567890abcdef1234567890abcdef1234567890",
+    "hash": "e2d3c4b5a6789012345678901234567890abcdef1234567890abcdef1234567890"
+  },
+  {
+    "index": 2,
+    "timestamp": "2024-01-01T12:05:00.000Z",
+    "senderId": "bob@whispernet.com",
+    "message": "Hi Alice! Welcome to the network. This blockchain messaging is really cool!",
+    "previousHash": "e2d3c4b5a6789012345678901234567890abcdef1234567890abcdef1234567890",
+    "signature": "c3d4e5f6789012345678901234567890abcdef1234567890abcdef1234567890abcd",
+    "hash": "d3c4b5a6789012345678901234567890abcdef1234567890abcdef1234567890abcd"
+  },
+  {
+    "index": 3,
+    "timestamp": "2024-01-01T12:10:00.000Z",
+    "senderId": "charlie@whispernet.com",
+    "message": "Agreed! The decentralized approach ensures message integrity and prevents tampering.",
+    "previousHash": "d3c4b5a6789012345678901234567890abcdef1234567890abcdef1234567890abcd",
+    "signature": "d4e5f6789012345678901234567890abcdef1234567890abcdef1234567890abcdef",
+    "hash": "c4b5a6789012345678901234567890abcdef1234567890abcdef1234567890abcdef"
+  }
+]
